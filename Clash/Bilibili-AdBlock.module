@@ -1,0 +1,9 @@
+#!name=Bilibili-AdBlock
+#!desc=Bilibili ad response filter
+#!author=JEFFRY-ZH
+
+[Script]
+Bilibili-AdBlock = type=http-response, pattern=^https?://app\.bilibili\.com/x/v2/(feed/index|splash/show|splash/list)(\?.*)?$, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/JEFFRY-ZH/Bilibili-AdBlock/main/bilibili_ad.js
+
+[MITM]
+hostname = %APPEND% app.bilibili.com
