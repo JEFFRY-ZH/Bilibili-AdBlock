@@ -4,8 +4,8 @@ Bilibili iOS 首页推荐与开屏广告过滤规则，基于已采集的 HAR �
 
 ## 支持平台
 
-- **Quantumult X**：通过根目录的 `Bilibili.conf` 加载响应脚本。
-- **ProjectClash Clash Client（iOS/iPadOS）**：通过 `Clash/Bilibili-AdBlock.module` 加载响应脚本。
+- **Quantumult X**：根目录的 `Bilibili.conf`。
+- **ProjectClash Clash Client（iOS/iPadOS）**：`Clash/Bilibili.conf`，以 Clash 官方支持的 Quantumult X 兼容模块格式导入。
 
 两个入口共用根目录的 `bilibili_ad.js`，避免维护两套过滤算法。
 
@@ -37,13 +37,15 @@ Bilibili iOS 首页推荐与开屏广告过滤规则，基于已采集的 HAR �
 3. 启用引用，确保 MitM 已开启、证书已安装并完全信任。
 4. 关闭其他处理相同接口的旧规则后，重新打开 Bilibili。
 
-## Clash iOS 安装
+## ProjectClash Clash iOS 安装
 
 请参阅 [Clash/README.md](Clash/README.md)。
 
-模块地址：
+Clash 模块地址：
 
-`https://raw.githubusercontent.com/JEFFRY-ZH/Bilibili-AdBlock/main/Clash/Bilibili-AdBlock.module`
+`https://raw.githubusercontent.com/JEFFRY-ZH/Bilibili-AdBlock/main/Clash/Bilibili.conf`
+
+Clash 官方兼容说明要求导入的资源使用 `.conf` 或 `.snippet` 格式，或包含 `[rewrite_local]`、`[mitm]` 等段；本项目因此为 Clash 单独提供兼容入口。
 
 ## 重要说明
 
