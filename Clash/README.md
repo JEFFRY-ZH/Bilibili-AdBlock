@@ -28,7 +28,7 @@
 
 ## 过滤范围
 
-- `/x/v2/feed/index`：删除 `ad_info.is_ad === true)、`card_goto === "ad_av"`、`card_goto === "ad_inline_av"` 的推荐项目。
+- `/x/v2/feed/index`：删除 `ad_info.is_ad === true`、`card_goto === "ad_av"`、`card_goto === "ad_inline_av"` 的推荐项目。
 - `/x/v2/splash/show`：删除素材或排期自身明确标记为广告的项目。
 - `/x/v2/splash/list`：删除明确标记为广告的预加载素材及排期。
 
